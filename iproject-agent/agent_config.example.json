@@ -1,0 +1,9 @@
+{
+  "server_url": "wss://192.168.1.100:8001",
+  "machine_name": "LAB-PC-01",
+  "screenshot_interval": 5,
+  "reconnect_attempts": 10,
+  "reconnect_delay": 5,
+  "compression_quality": 60,
+  "enable_student_login": false
+}
